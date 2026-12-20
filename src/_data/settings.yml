@@ -51,7 +51,7 @@ wedding:
   dress_code: "Formal — Black tie optional"
   dress_code_detail: "Tuxedos, dark suits, floor-length gowns, and pantsuits welcome."
   dress_code_white: "Please refrain from wearing white, ivory, and cream tones, kindly reserved for the bride."
-  dress_code_note: "Block heels or wedges are best on the garden lawn."
+  dress_code_note: "Block heels or wedges are probably best on the garden lawn."
   rsvp_cta: "Kindly RSVP"
   rsvp_deadline: "March 1, 2027"
   # RSVP → Google Form. form_action is the form's ".../formResponse" URL; each entry is the
@@ -72,12 +72,16 @@ wedding:
 
   story_heading: "How it began"
   # Blank lines between paragraphs start a new paragraph on the page.
-  story_text: |
+  # Markdown works here: **bold**, *italic*.
+  story_his: |
     Andrew and Blue met so serendipitously that it almost sounds like they made it up — both of them got lost trying to find the room to their class on the first day of university.
 
     As their friendship grew over the year that followed, Andrew realized that he could not let someone as extraordinary go and finally built up the courage to ask Blue out after a screening of the Bee Movie.
 
     Through a pandemic, five degrees, five moves, seven jobs, and countless getaways around the world, their relationship will culminate on their wedding on May 8, 2027. We hope to see you there!
+
+  story_hers: |
+    On the first day of college, we ended up going to exactly the same **wrong** room for class. After a journey of finding the correct room (across campus) together, we became quick friends and project partners. Before long, after being enamored by how kind, funny, and caring Andrew was, we started our journey of being sometimes-less-lost two together. 9 years of thrilling, peaceful, happy, and sad days later, we can't wait to create infinite more.
 
   schedule_eyebrow: "May 8–9, 2027"
 
@@ -120,9 +124,9 @@ wedding:
     - name: "Palestine Children's Relief Fund"
       link: "https://pcrf1.app.neoncrm.com/campaigns/2532/fundraiser/1281261"
     - name: "Planned Parenthood"
-      link: "https://www.plannedparenthood.org/"
+      link: "https://www.weareplannedparenthood.org/onlineactions/2U7UN1iNhESWUfDs4gDPNg2?t=true&ttype=2"
     - name: "The Trevor Project"
-      link: "https://www.thetrevorproject.org/"
+      link: "https://give.thetrevorproject.org/fundraiser/7765132"
   honeymoon_fund_description: >-
     In place of a registry, we've set up a small fund for our life together. Whether it goes
     toward our honeymoon, a corner of a first home, something special for Mel, or a
@@ -130,7 +134,7 @@ wedding:
   honeymoon_fund_link: "#"
   # Payment options for the honeymoon fund. Leave a value blank ("") to hide that button.
   payments:
-    venmo: "Blue-Lin"        # without the @, e.g. "blue-lin"
+    venmo: "Andrew-Chang-18"  
     paypal: "timeforchang"     # the part after paypal.me/
     zelle: "4043982933"          # email or phone registered with Zelle
     note: "Wedding gift"              # prefilled note in Venmo

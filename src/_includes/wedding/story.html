@@ -35,8 +35,13 @@
       </div>
 
       <div class="story-text-col reveal">
+        <div class="story-toggle" role="tablist" aria-label="Whose version">
+          <button class="story-tab active" role="tab" aria-selected="true" aria-controls="story-his" id="story-tab-his" data-story="his">His version</button>
+          <button class="story-tab" role="tab" aria-selected="false" aria-controls="story-hers" id="story-tab-hers" data-story="hers">Her version</button>
+        </div>
         <div class="story-body">
-          <div class="story-drop-cap">{{ site.data.settings.wedding.story_text | markdownify }}</div>
+          <div class="story-drop-cap story-version" id="story-his" role="tabpanel" aria-labelledby="story-tab-his">{{ site.data.settings.wedding.story_his | markdownify }}</div>
+          <div class="story-drop-cap story-version" id="story-hers" role="tabpanel" aria-labelledby="story-tab-hers" hidden>{{ site.data.settings.wedding.story_hers | markdownify }}</div>
         </div>
       </div>
 

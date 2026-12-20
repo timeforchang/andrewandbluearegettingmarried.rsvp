@@ -167,6 +167,18 @@ document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
   wrapper.addEventListener('mouseleave',startAuto);
   startAuto();
 })();
+/* story: his / her version toggle */
+(function(){
+  const tabs=document.querySelectorAll('.story-tab');
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(o=>{
+      const on=o===t;
+      o.classList.toggle('active',on);
+      o.setAttribute('aria-selected',on);
+      document.getElementById('story-'+o.dataset.story).hidden=!on;
+    });
+  }));
+})();
 /* gallery filter + lightbox */
 (function(){
   const grid=document.querySelector('.gallery-grid');
