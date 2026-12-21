@@ -39,6 +39,9 @@ jobs:
       - name: Install Node dependencies
         run: npm install --legacy-peer-deps
 
+      - name: Check forms match the live Google Forms
+        run: node scripts/check-forms.js
+
       - name: Build assets with Webpack
         run: npm run build:webpack
 
